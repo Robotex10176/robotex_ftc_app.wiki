@@ -1,0 +1,3 @@
+Welcome to the robotex_ftc_app home page.
+
+This repository is intended for team 10176's code only. If you wish to copy it for your own teams uses, that is fine with us although you would have to erase our code and information and replace it with your own. We may not even update this from the official FTC repository. We recommend that you fork the FTC SDK from the official FTC repository instead of ours. The official repository can be found at the _forked from_ link at the top left of this screen.
