@@ -12,7 +12,7 @@ Watch the next two videos to learn how to write basic TeleOp and Autonomous prog
 
 [![Autonomous Basics](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=kOapppDNlSA&index=6&list=PLJIJCo7cYsE-ma0iYtbCf27s7zgLq-73i)
 
-The next two videos walk through how to wire and configure electronics as well as how to run code on the phones, and using input from encoders.
+The next three videos walk through how to wire and configure electronics as well as how to run code on the phones, and using input from encoders.
 
 [![Wiring and Configuring Electronics](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=lbeAefQTZXQ&list=PLJIJCo7cYsE-ma0iYtbCf27s7zgLq-73i&index=4)
 
